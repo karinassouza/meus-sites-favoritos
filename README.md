@@ -23,11 +23,12 @@ Esta página web foi criada com o objetivo de reunir alguns dos meus sites favor
 🛠️ Tecnologias utilizadas
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ▶️ Como executar
 
 Copie o código
+
 Entre no python (https://www.lncc.br/~borges/php/testar.html)
+
 Execute o código.
